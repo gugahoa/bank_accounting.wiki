@@ -15,7 +15,7 @@ This page will try to give you the necessary information to understand the desig
 
 
 # What's Double Entry Bookkeeping?
-It's a method that accountants use to properly manage a business accounting.
+It's a method that accountants use to properly manage business accounting.
 
 The main use is as an error detection tool. In the Accounting world, two equations that must always be satisfied:
 `Assets = Liabilities + Capital` and `Total Credit = Total Debit`
@@ -63,7 +63,7 @@ Bank Cash Liability is a Nominal Account. Remember from the mnemonic **CLIC**, t
 
 ## Transfer between Checking Accounts
 
-Strictly speaking, the liability didn't change when there's a transfer between checking accounts, it just moved addresses.
+Strictly speaking, the liability doesn't change when there's a transfer between checking accounts, it just moved addresses.
 
  The transaction would play out like this:
 ```
@@ -91,7 +91,7 @@ Remember from **CLIC**: Credit increases income value. So it's a debit on Client
 The way to classify accounts is context-dependent, so don't fret over it. If we follow Brazil's "Manual de Contabilidade Societária", 3rd edition, Section 2.4.3, it would be a liability.
 
 # Conclusion
-We're not exploring all facets of Bank Accounting using Double Entry Bookkeeping in this page, as it  would start to get increasingly complex for the problem at hand. I believe that all that is written here is enough to be able to grasp why some design decisions were made, and how to improve upon the model and code herein.
+We're not exploring all facets of Bank Accounting using Double Entry Bookkeeping on this page, as it would start to get increasingly complex for the problem at hand. I believe that all that is written here is enough to be able to grasp why some design decisions were made, and how to improve upon the model and code herein.
 
 ***
 > Note: If having to go through a Nominal Account sounded a little weird to you, refer to the [Database Model](https://github.com/gugahoa/bank_accounting/blob/master/CONTRIBUTING.md#database-model). The simple explanation is that separating Personal Account from Nominal Account is to use the same language from the business domain on our software, this prevents miscommunication because engineers are using a different vocabulary from the rest of the company.
