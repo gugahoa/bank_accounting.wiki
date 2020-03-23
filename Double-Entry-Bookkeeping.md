@@ -23,12 +23,12 @@ The main use is as an error detection tool. In the Accounting world, two equatio
 With Double Entry Bookkeeping, every credit in an account is followed by a debit in another. There's no value creation, otherwise, the equations wouldn't balance.
 > In Accounting, the industry, there are ways to create and destroy value, which is denoted by a company profit and loss, but for our case, which is to track transactions between accounts we'll ignore that.
 
-In the Traditional Approach, which we're adopting here, there are three kinds of accounts:
+In the Traditional Approach, which we're adopting here, they separate accounts in three kinds to reason about debit and credit:
 - Real Account: Accounts to track capital
 - Personal Account: This will be the account of people that does business with us.
 - Nominal Account: Here you can track things like liabilities, assets, gain and loss.
 
-But in practice, there are 6 kinds of accounts:
+In practice, there are 6 kinds of accounts:
 - Expenses
 - Assets
 - Drawings
@@ -59,7 +59,7 @@ C - Client A Checking - $50
 D - Bank Cash Liability - $50
 ```
 
-Bank Cash Liability is a Nominal Account. Remember from the mnemonic **CLIC**, that a liability account decreases value on debit and increases value on credit. So the value in the Client A Checking increased in value.
+Bank Cash Liability is a Nominal Account. Remember from the mnemonic **CLIC**, that a liability account decreases value on debit and increases value on credit. So the value in Client A Checking increased in value.
 
 ## Transfer between Checking Accounts
 
@@ -74,7 +74,7 @@ D - Bank Cash Liability - $50
 C - Client B Checking - $50
 ```
 
-So it's a debit on the Client A Checking, a credit on Bank Cash Liability. The value on the Client A Checking decreased, and the value on Bank Cash Liability increased. But this transaction comes with the obligation that the bank will transfer the money to Client B. So there's a debit on Bank Cash Liability and a credit on the Client B Checking.
+So it's a debit on Client A Checking, a credit Bank Cash Liability. The value on Client A Checking decreased, and the value on Bank Cash Liability increased. However this transaction comes with the obligation that the bank will transfer the money to Client B. So there's a debit on Bank Cash Liability and a credit on Client B Checking.
 
 ## Applying a fee
 
@@ -91,7 +91,8 @@ Remember from **CLIC**: Credit increases income value. So it's a debit on Client
 The way to classify accounts is context-dependent, so don't fret over it. If we follow Brazil's "Manual de Contabilidade Societária", 3rd edition, Section 2.4.3, it would be a liability.
 
 # Conclusion
-We're not exploring all facets of Bank Accounting using Double Entry Bookkeeping on this page, as it would start to get increasingly complex for the problem at hand. I believe that all that is written here is enough to be able to grasp why some design decisions were made, and how to improve upon the model and code herein.
+
+After reading this page, you should come out with enough context to reason about why some design decisions were made, and what the future for this system looks like.
 
 ***
 > Note: If having to go through a Nominal Account sounded a little weird to you, refer to the [Database Model](https://github.com/gugahoa/bank_accounting/blob/master/CONTRIBUTING.md#database-model). The simple explanation is that separating Personal Account from Nominal Account is to use the same language from the business domain on our software, this prevents miscommunication because engineers are using a different vocabulary from the rest of the company.
