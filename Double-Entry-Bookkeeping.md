@@ -10,6 +10,7 @@ This page will try to give you the necessary information to understand the desig
     * [Transfer between Checking Accounts](#transfer-between-checking-accounts)
     * [Applying a fee](#applying-a-fee)
     * [Why is Bank Cash a liability and not an asset?](#why-is-bank-cash-a-liability-and-not-an-asset)
+  * [Conclusion](#conclusion)
 <!--te-->
 
 
@@ -89,6 +90,8 @@ Remember from **CLIC**: Credit increases income value. So it's a debit on Client
 
 The way to classify accounts is context-dependent, so don't fret over it. If we follow Brazil's "Manual de Contabilidade Societária", 3rd edition, Section 2.4.3, it would be a liability.
 
+# Conclusion
+We're not exploring all facets of Bank Accounting using Double Entry Bookkeeping in this page, as it  would start to get increasingly complex for the problem at hand. I believe that all that is written here is enough to be able to grasp why some design decisions were made, and how to improve upon the model and code herein.
 
 ***
 > Note: If having to go through a Nominal Account sounded a little weird to you, refer to the [Database Model](https://github.com/gugahoa/bank_accounting/blob/master/CONTRIBUTING.md#database-model). The simple explanation is that separating Personal Account from Nominal Account is to use the same language from the business domain on our software, this prevents miscommunication because engineers are using a different vocabulary from the rest of the company.
