@@ -4,6 +4,7 @@ This page will try to give you the necessary information to understand the desig
   * [Double Entry Bookkeeping](#double-entry-bookkeeping)
   * [Table of Contents](#table-of-contents)
   * [What's Double Entry Bookkeeping](#whats-double-entry-bookkeeping)
+    * [How to classify accounts?](#how-to-classify-accounts)
   * [Bank Perspective](#bank-perspective)
     * [Classifying Checking Accounts](#classifying-checking-accounts)
     * [Deposit to Checking Accounts](#deposit-to-checking-accounts)
@@ -42,14 +43,22 @@ To remember how debit and credit affect each account, remember this mnemonic:
 
 **CLIC**: **C**redit increases value of **L**iabilities, **I**ncome and **C**apital
 
+## How to classify accounts?
+Classifying the kind of each account is highly context-dependent. It can even change from country to country. If you're from Brazil and want to learn more about this, I recommend reading Section 2 from "Manual de Contabilidade Societária", 3rd edition.
+
+The most important thing right now is to understand **DEADCLIC** to know when debit increases an account value (and credit decreases) and when credit increases an account value (and debit decreases).
+
 # Bank Perspective
 Let's adopt the Bank Perspective to better understand how some operations will be inserted into the Double Entry Bookkeeping system.
 
 ## Classifying Checking Accounts
 
-From the bank's perspective, all checking accounts are liabilities, and they increase in value when credited, and decrease in value when debited.
+Checking Accounts are the Bank Client's accounts.
+Using the Traditional Approach, a Checking Account is a type of Personal Account, as they're accounts from people that the bank does business with.
 
-Why is that? Because when the client deposits an amount to the bank, it creates an obligation for the bank to have it ready for the client when they need to use it, so it's a liability.
+When a client deposits an amount to the bank, it creates an obligation for the bank to have it ready for the client when they need to use it. With that context in mind, then Checking Accounts are a liability to the bank.
+
+Remember **CLIC**: Credit increases the value of **Liabilities**, Income and Capital. So a credit on a Checking Account increases its value.
 
 ## Deposit to Checking Accounts
 
@@ -59,7 +68,7 @@ C - Client A Checking - $50
 D - Bank Cash Liability - $50
 ```
 
-Bank Cash Liability is a Nominal Account. Remember from the mnemonic **CLIC**, that a liability account decreases value on debit and increases value on credit. So the value in Client A Checking increased in value.
+Bank Cash Liability is a Nominal Account. Remember from the mnemonic **CLIC**, that a liability account increases value on credit and decreases value on debit. So the value in Client A Checking increased in value.
 
 ## Transfer between Checking Accounts
 
