@@ -85,6 +85,8 @@ C - Client B Checking - $50
 
 So it's a debit on Client A Checking, a credit Bank Cash Liability. The value on Client A Checking decreased, and the value on Bank Cash Liability increased. However this transaction comes with the obligation that the bank will transfer the money to Client B. So there's a debit on Bank Cash Liability and a credit on Client B Checking.
 
+> Note: If having to go through a Nominal Account sounded a little weird to you, refer to the [Database Model](https://github.com/gugahoa/bank_accounting/blob/master/CONTRIBUTING.md#database-model) and [Nominal Account and Personal Account](https://github.com/gugahoa/bank_accounting/blob/master/CONTRIBUTING.md#nominal-account-and-personal-account). The simple explanation is that separating Personal Account from Nominal Account is to use the same language from the business domain on our software, this prevents miscommunication because engineers are using a different vocabulary from the rest of the company.
+
 ## Applying a fee
 
 When applying a fee to a withdraw, we're moving money to an income Nominal Account. Let's say that every month we apply a fee to all accounts. The transaction would look like:
@@ -102,6 +104,3 @@ The way to classify accounts is context-dependent, so don't fret over it. If we 
 # Conclusion
 
 After reading this page, you should come out with enough context to reason about why some design decisions were made, and what the future for this system looks like.
-
-***
-> Note: If having to go through a Nominal Account sounded a little weird to you, refer to the [Database Model](https://github.com/gugahoa/bank_accounting/blob/master/CONTRIBUTING.md#database-model). The simple explanation is that separating Personal Account from Nominal Account is to use the same language from the business domain on our software, this prevents miscommunication because engineers are using a different vocabulary from the rest of the company.
