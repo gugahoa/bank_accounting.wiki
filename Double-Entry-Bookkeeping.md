@@ -93,6 +93,8 @@ So it's a debit on Client A Checking, a credit Bank Cash Asset. The value on Cli
 
 > Note: If having to go through a Nominal Account sounded a little weird to you, refer to the [Database Model](https://github.com/gugahoa/bank_accounting/blob/master/CONTRIBUTING.md#database-model) and [Nominal Account and Personal Account](https://github.com/gugahoa/bank_accounting/blob/master/CONTRIBUTING.md#nominal-account-and-personal-account). The simple explanation is that separating Personal Account from Nominal Account is to use the same language from the business domain on our software, this prevents miscommunication because engineers are using a different vocabulary from the rest of the company.
 
+> Note 2: If going through an asset Nominal Account instead of a liability Nominal Account doesn't make sense to you, refer to [Why does transfers go through an Asset Nominal Account, instead of a Liability?](https://github.com/gugahoa/bank_accounting/blob/master/CONTRIBUTING.md#why-does-transfers-go-through-an-asset-nominal-account-instead-of-a-liability)
+
 ## Applying a fee
 
 When applying a fee to a withdraw, we're moving money to an income Nominal Account. Let's say that every month we apply a fee to all accounts. The transaction would look like:
