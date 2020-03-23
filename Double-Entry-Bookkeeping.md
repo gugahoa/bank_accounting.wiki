@@ -63,7 +63,7 @@ Bank Cash Liability is a Nominal Account. Remember from the mnemonic **CLIC**, t
 
 ## Transfer between Checking Accounts
 
-Strictly speaking, the liability doesn't change when there's a transfer between checking accounts, it just moved addresses.
+Strictly speaking, the liability doesn't change when there's a transfer between checking accounts, it just moves addresses.
 
  The transaction would play out like this:
 ```
