@@ -70,7 +70,7 @@ Debit - Bank Cash Asset - $50
 
 Bank Cash Asset is a Nominal Account, owned by the Bank.
 
-Here there's a Credit being made to Client A Checking in the value of $50 and a debit being made to Bank Cash Asset in the value of $50.
+Here there's a credit being made to Client A Checking in the value of $50 and debit being made to Bank Cash Asset in the value of $50.
 
 Remember from the mnemonic **DEADCLIC**, that a liability account increases value on credit and decreases value on debit and an asset account increases value on debit and decreases on credit.
 
@@ -93,7 +93,7 @@ So it's a debit on Client A Checking, a credit Bank Cash Asset. The value on Cli
 
 > Note: If having to go through a Nominal Account sounded a little weird to you, refer to the [Database Model](https://github.com/gugahoa/bank_accounting/blob/master/CONTRIBUTING.md#database-model) and [Nominal Account and Personal Account](https://github.com/gugahoa/bank_accounting/blob/master/CONTRIBUTING.md#nominal-account-and-personal-account). The simple explanation is that separating Personal Account from Nominal Account is to use the same language from the business domain on our software, this prevents miscommunication because engineers are using a different vocabulary from the rest of the company.
 
-> Note 2: If going through an asset Nominal Account instead of a liability Nominal Account doesn't make sense to you, refer to [Why does transfers go through an Asset Nominal Account, instead of a Liability?](https://github.com/gugahoa/bank_accounting/blob/master/CONTRIBUTING.md#why-does-transfers-go-through-an-asset-nominal-account-instead-of-a-liability)
+> Note 2: If going through an asset Nominal Account instead of a liability Nominal Account doesn't make sense to you, refer to [Why do transfers go through an Asset Nominal Account, instead of a Liability?](https://github.com/gugahoa/bank_accounting/blob/master/CONTRIBUTING.md#why-does-transfers-go-through-an-asset-nominal-account-instead-of-a-liability)
 
 ## Applying a fee
 
