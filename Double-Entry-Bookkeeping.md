@@ -1,5 +1,6 @@
 This page will try to give you the necessary information to understand the design decisions that went into the project, and to provide an overview of the business domain.
 
+# Table of Contents
 <!--ts-->
   * [Double Entry Bookkeeping](#double-entry-bookkeeping)
   * [Table of Contents](#table-of-contents)
